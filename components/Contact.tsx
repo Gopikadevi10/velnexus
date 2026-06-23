@@ -145,7 +145,7 @@ export default function Contact() {
               <ContactInfoItem
                 Icon={Phone}
                 label="Phone"
-                value="+1 (000) 000-0000"
+                value="+91 8220830905"
                 href="tel:+918220830905"
               />
             </div>
